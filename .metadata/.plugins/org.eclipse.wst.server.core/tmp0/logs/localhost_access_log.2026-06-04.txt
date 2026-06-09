@@ -1,0 +1,13 @@
+127.0.0.1 - - [04/Jun/2026:11:30:46 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:30:47 +0530] "GET /classwork/index.html HTTP/1.1" 200 191
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:30:52 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:33:35 +0530] "GET /classwork/index.html HTTP/1.1" 200 337
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:34:12 +0530] "GET /classwork/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:34:25 +0530] "GET /classwork/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:46:45 +0530] "GET /classwork/index.html HTTP/1.1" 200 494
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:47:02 +0530] "GET /classwork/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:47:11 +0530] "GET /classwork/index.html HTTP/1.1" 200 499
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:47:54 +0530] "GET /classwork/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:11:48:14 +0530] "GET /classwork/index.html HTTP/1.1" 200 510
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:12:05:28 +0530] "GET /classwork/index.html HTTP/1.1" 200 343
+0:0:0:0:0:0:0:1 - - [04/Jun/2026:12:05:38 +0530] "GET /classwork/post?name=test&pwd=1234 HTTP/1.1" 404 770

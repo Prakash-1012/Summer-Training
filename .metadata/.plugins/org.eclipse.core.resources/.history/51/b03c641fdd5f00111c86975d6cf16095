@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="post">
+Username <input type="text" placeholder="enter your name" name="name">
+<br>
+Email <input type="email" placeholder="enter your email" name="email">
+<br>
+Password <input type="password" placeholder="enter your password" name="pwd">
+Confirm Password <input type="password" placeholder="enter your password" name="cpwd">
+<br>
+<button type="submit"></button>
+</form>
+</body>
+</html>

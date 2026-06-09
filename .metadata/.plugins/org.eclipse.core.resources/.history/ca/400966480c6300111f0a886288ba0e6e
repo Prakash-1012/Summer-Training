@@ -1,0 +1,5 @@
+package com.validation.springValidation;
+
+public class Voter {
+
+}

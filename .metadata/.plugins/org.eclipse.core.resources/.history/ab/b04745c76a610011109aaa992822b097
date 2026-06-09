@@ -1,0 +1,15 @@
+package FeeService.FeeService;
+
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/Fee-provider")
+public class FeeController {
+	public String(@PathVariable int fee) {
+		
+		return "fees payment for" + fee + "is done";
+	}
+
+}
